@@ -1,0 +1,8 @@
+stateDiagram-v2
+  [*] --> pending : reserve seats
+  pending --> confirmed : approve
+  confirmed --> completed : check in
+  pending --> cancelled : release seats
+  confirmed --> cancelled : release seats
+  completed --> [*]
+  cancelled --> [*]

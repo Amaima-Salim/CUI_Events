@@ -1,0 +1,50 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> build
+> next build
+
+   ▲ Next.js 15.5.31
+   - Experiments (use with caution):
+     · cpus: 2
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 5.5s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/13) ...
+   Generating static pages (3/13) 
+   Generating static pages (6/13) 
+   Generating static pages (9/13) 
+ ✓ Generating static pages (13/13)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                    1.56 kB         108 kB
+├ ○ /_not-found                            135 B         103 kB
+├ ƒ /admin                               2.77 kB         117 kB
+├ ƒ /api/auth/[...nextauth]                135 B         103 kB
+├ ƒ /api/backend/[...path]                 135 B         103 kB
+├ ƒ /api/health                            135 B         103 kB
+├ ƒ /api/register                          135 B         103 kB
+├ ○ /dashboard                           14.6 kB         142 kB
+├ ○ /forbidden                             167 B         106 kB
+├ ○ /icon.svg                                0 B            0 B
+├ ○ /login                               1.48 kB         117 kB
+├ ○ /register                            1.48 kB         117 kB
+├ ƒ /resources                           2.46 kB         118 kB
+├ ● /resources/[id]                      2.93 kB         130 kB
+├ ƒ /staff                               2.85 kB         109 kB
+├ ƒ /staff/events                        4.45 kB         122 kB
+├ ƒ /staff/events/[id]                     182 B         122 kB
+└ ƒ /staff/reservations                    168 B         119 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/255-7494a9ede854e6b1.js       46.6 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js  54.2 kB
+  └ other shared chunks (total)          1.92 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

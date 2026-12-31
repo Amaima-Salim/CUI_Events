@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor A as First student
+  participant API as Express
+  participant DB as MongoDB
+  actor B as Second student
+  A->>API: POST bookings for one
+  B->>API: POST bookings for one
+  API->>DB: Conditional decrement inside transaction
+  DB-->>API: One becomes zero
+  API->>DB: Insert pending reservation and commit
+  API-->>A: 201 and reservation code
+  API->>DB: Conditional decrement after contention retry
+  DB-->>API: No match, current event has zero seats
+  API-->>B: 409 No seats left
+  Note over B: Remove optimistic row and show message

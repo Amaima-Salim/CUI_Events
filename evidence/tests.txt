@@ -1,0 +1,16 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> jest --verbose --runInBand
+
+PASS __tests__/ResourceCard.test.tsx
+  ✓ resource card shows its availability (80 ms)
+
+PASS __tests__/BookingForm.test.tsx
+  ✓ booking form shows a validation message for empty input (69 ms)
+
+Test Suites: 2 passed, 2 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        1.52 s
+Ran all test suites.

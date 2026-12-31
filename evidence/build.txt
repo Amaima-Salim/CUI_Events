@@ -1,0 +1,56 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> build
+> next build
+
+   ▲ Next.js 15.5.31
+   - Environments: .env
+   - Experiments (use with caution):
+     · cpus: 2
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 6.6s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/22) ...
+   Generating static pages (5/22) 
+   Generating static pages (10/22) 
+   Generating static pages (16/22) 
+ ✓ Generating static pages (22/22)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                   Size  First Load JS  Revalidate  Expire
+┌ ○ /                                      3.73 kB         120 kB
+├ ○ /_not-found                              135 B         103 kB
+├ ƒ /admin                                 2.38 kB         117 kB
+├ ƒ /api/auth/[...nextauth]                  135 B         103 kB
+├ ƒ /api/backend/[...path]                   135 B         103 kB
+├ ƒ /api/health                              135 B         103 kB
+├ ƒ /api/register                            135 B         103 kB
+├ ○ /dashboard                             14.2 kB         142 kB
+├ ○ /forbidden                               167 B         106 kB
+├ ○ /icon.svg                                  0 B            0 B
+├ ○ /login                                 1.48 kB         117 kB
+├ ○ /register                              1.48 kB         117 kB
+├ ƒ /resources                             2.96 kB         119 kB
+├ ● /resources/[id]                        3.55 kB         131 kB          1m      1y
+├   ├ /resources/6b361f52d669d64470447272                                  1m      1y
+├   ├ /resources/6b361f52d669d6447044726c                                  1m      1y
+├   ├ /resources/6b361f52d669d6447044726d                                  1m      1y
+├   └ [+5 more paths]
+├ ○ /saved                                 3.07 kB         119 kB
+├ ƒ /staff                                 2.85 kB         109 kB
+├ ƒ /staff/events                          4.07 kB         122 kB
+├ ƒ /staff/events/[id]                       182 B         122 kB
+└ ƒ /staff/reservations                      167 B         119 kB
++ First Load JS shared by all               103 kB
+  ├ chunks/255-7494a9ede854e6b1.js         46.6 kB
+  ├ chunks/4bd1b696-c023c6e3521b1417.js    54.2 kB
+  └ other shared chunks (total)            1.92 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

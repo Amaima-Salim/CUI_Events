@@ -1,0 +1,13 @@
+flowchart TD
+  B[Browser] -->|Navigate| N[Next.js App Router]
+  N --> S[Server Components]
+  N --> A[NextAuth and middleware]
+  B -->|TanStack Query| P[Next route handlers]
+  P --> A
+  S --> E[Express API]
+  P -->|Bearer JWT| E
+  A -->|Login and refresh| E
+  E --> M[(MongoDB replica set)]
+  E --> R[(Redis cache)]
+  E -->|After commit| W[Socket.IO rooms]
+  W -->|WebSocket| B

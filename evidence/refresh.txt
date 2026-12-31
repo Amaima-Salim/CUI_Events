@@ -1,0 +1,5 @@
+Session cookie changed and authenticated bookings returned 200.
+{"level":30,"time":"2026-12-31T08:57:36.981Z","service":"campus-booking","correlationId":"refresh-FA23-BCS-015","method":"GET","path":"/api/backend/bookings/mine","msg":"request received"}
+{"level":30,"time":"2026-12-31T08:57:36.997Z","service":"campus-booking","correlationId":"refresh-FA23-BCS-015","msg":"access token refreshed"}
+{"level":30,"time":"2026-12-31T08:57:36.997Z","service":"campus-booking","correlationId":"refresh-FA23-BCS-015","path":"/api/backend/bookings/mine","outcome":"next","msg":"middleware finished"}
+{"level":30,"time":"2026-12-31T08:57:37.011Z","service":"campus-booking","correlationId":"refresh-FA23-BCS-015","path":"bookings/mine","method":"GET","status":200,"msg":"api call finished"}

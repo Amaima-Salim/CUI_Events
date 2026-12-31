@@ -1,0 +1,4 @@
+{"level":30,"time":"2026-12-31T09:26:49.203Z","service":"campus-booking","correlationId":"exam-FA23-BCS-015","method":"GET","path":"/api/health","msg":"request received"}
+{"level":30,"time":"2026-12-31T09:26:49.205Z","service":"campus-booking","correlationId":"exam-FA23-BCS-015","msg":"health check started"}
+{"level":30,"time":"2026-12-31T09:26:49.203Z","service":"campus-booking","correlationId":"exam-FA23-BCS-015","path":"/api/health","outcome":"next","msg":"middleware finished"}
+{"level":30,"time":"2026-12-31T09:26:49.210Z","service":"campus-booking","correlationId":"exam-FA23-BCS-015","api":"up","msg":"health check finished"}

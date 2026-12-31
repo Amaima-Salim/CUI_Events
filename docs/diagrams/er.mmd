@@ -1,0 +1,48 @@
+erDiagram
+  USER ||--o{ EVENT : publishes
+  USER ||--o{ REFRESH_TOKEN : owns
+  USER ||--o{ RESERVATION : makes
+  EVENT ||--o{ RESERVATION : receives
+  RESERVATION ||--|{ STATUS_ENTRY : embeds
+  USER ||--o{ STATUS_ENTRY : changes
+  USER {
+    ObjectId _id PK
+    string username UK
+    string email UK
+    string name
+    string passwordHash
+    string role
+  }
+  REFRESH_TOKEN {
+    ObjectId _id PK
+    ObjectId user FK
+    string tokenHash UK
+    date expiresAt
+    date replacedAt
+    date revokedAt
+  }
+  EVENT {
+    ObjectId _id PK
+    ObjectId createdBy FK
+    string title
+    string description
+    string category
+    string venue
+    date startsAt
+    date endsAt
+    int capacity
+    int seatsLeft
+  }
+  RESERVATION {
+    ObjectId _id PK
+    string code UK
+    ObjectId user FK
+    ObjectId event FK
+    int seats
+    string status
+  }
+  STATUS_ENTRY {
+    string status
+    ObjectId by FK
+    date at
+  }

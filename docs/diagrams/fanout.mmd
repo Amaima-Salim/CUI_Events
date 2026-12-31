@@ -1,0 +1,16 @@
+sequenceDiagram
+  participant A as API 1
+  participant R as Redis
+  participant B as API 2
+  participant U as Owner
+  participant V as Other student
+  Note over A: Mongo transaction committed
+  A->>R: Invalidate catalogue
+  A-->>U: seats:changed via events room
+  A->>R: Publish seats:changed
+  R-->>B: Deliver room packet
+  B-->>V: Update seat count
+  A-->>U: reservation:created via owner room
+  A->>R: Publish to owner and staff rooms
+  R-->>B: Deliver only to matching rooms
+  Note over V: No private reservation data

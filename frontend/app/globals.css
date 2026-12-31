@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@layer base {
+  body { @apply bg-slate-50 text-slate-800 antialiased; }
+  h1 { @apply text-3xl font-bold tracking-tight text-slate-900; }
+  h2 { @apply text-lg font-semibold text-slate-900; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-indigo-500; }
+}
+@layer components {
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-secondary { @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-100; }
+  .btn-danger { @apply border border-rose-200 bg-white text-rose-700 hover:bg-rose-50; }
+  .btn-sm { @apply px-2.5 py-1.5 text-xs; }
+  .input { @apply mt-1 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm shadow-xs focus:border-indigo-500; }
+  .label { @apply block text-sm font-medium text-slate-700; }
+  .card { @apply rounded-lg border border-slate-200 bg-white p-5; }
+  .alert { @apply rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm font-medium text-rose-800; }
+  .table { @apply w-full text-left text-sm [&_td]:px-4 [&_td]:py-3 [&_th]:px-4 [&_th]:py-3 [&_th]:text-xs [&_th]:font-semibold [&_th]:uppercase [&_th]:text-slate-500 [&_tbody_tr]:border-t [&_tbody_tr]:border-slate-100; }
+}
+
+main :is(section, aside, article, form, .card, .input) { min-width:0; }
+main :is(h1,h2,p,a) { overflow-wrap:anywhere; }
+.table thead { background:#f8fafc; }
+.table tbody tr:hover { background:#f5f7ff; }
+@media (max-width: 640px) {
+  main .input { font-size:16px; max-width:100%; }
+  .btn { min-height:40px; }
+  nav .btn { min-height:34px; }
+  nav > div:first-of-type { flex-wrap:wrap; }
+  nav > div:first-of-type a { padding-inline:.45rem; }
+  main .table, main .table tbody, main .table tr { display:block; }
+  main .table thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+  main .table tr { padding:.75rem; }
+  main .table td { display:block; padding:.22rem; white-space:normal; overflow-wrap:anywhere; }
+  main .table td > div { flex-wrap:wrap; }
+}
+@media(max-width:640px) {
+  main input[name=q] { flex-basis:100%; }
+  main select[name=sort] { flex:1; }
+  .table td[data-label]::before { content:attr(data-label) " "; color:#475569; font-size:.8rem; font-weight:600; }
+}
+@theme {
+  --color-indigo-50:#e5efe9;
+  --color-indigo-400:#538276;
+  --color-indigo-500:#326b5e;
+  --color-indigo-600:#155346;
+  --color-indigo-700:#103e35;
+  --color-slate-50:#f7f7f2;
+  --color-slate-200:#dce1dc;
+  --color-slate-800:#20332e;
+  --color-slate-900:#122d27;
+}
+h1 {font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);font-weight:500;line-height:1.12}
+.mast {display:grid;grid-template-columns:1.65fr 1fr;gap:3rem;align-items:center;border-bottom:1px solid #abbab1;padding:2.8rem 0 3.5rem}
+.mast h1 {font-size:clamp(3.6rem,8vw,6.6rem);letter-spacing:-.055em;margin:.65rem 0 1rem}
+.mast h1 span {color:#bb4c28}
+.kicker {text-transform:uppercase;font-size:.71rem;font-weight:700;letter-spacing:.13em;color:#306052}
+.quick a {display:flex;align-items:center;justify-content:space-between;padding:1.1rem .25rem;border-top:1px solid #afbeb5;font-size:1.12rem;font-weight:600}
+.quick a:last-child {border-bottom:1px solid #afbeb5}
+.quick a:hover,.quick svg {color:#a34223}
+.listing {display:flex;flex-direction:column;transition:border-color .18s}
+.listing:hover {border-color:#689486}
+.dateblock {text-align:center;font-size:.7rem;letter-spacing:.1em;font-weight:700;text-transform:uppercase;color:#a33f20;border-right:1px solid #dce1dc;padding-right:1rem;min-width:3.4rem}
+.dateblock strong {display:block;color:#193c32;font: bold 1.9rem/1.05 Georgia,serif;letter-spacing:-.04em}
+.save {display:inline-grid;place-items:center;width:42px;height:42px;cursor:pointer;color:#405950;border-radius:.45rem}
+.save:hover,.save[aria-pressed=true] {background:#e5efe9;color:#155346}
+@media(max-width:740px){.mast{grid-template-columns:1fr;gap:1.5rem;padding:1rem 0 0;border:0}.quick a{padding:.8rem 0}}

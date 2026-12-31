@@ -1,0 +1,33 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> build
+> tsc
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> vitest run
+
+
+ RUN  v5.1.2 /workspace/scratch/68db6e097f6f/cui-events/backend
+
+
+ Test Files  2 passed (2)
+      Tests  15 passed (15)
+   Start at  13:59:57
+   Duration  3.36s (tests 67%, import 29%, transform 3%)
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test:concurrency
+> vitest run tests/concurrency.test.ts
+
+
+ RUN  v5.1.2 /workspace/scratch/68db6e097f6f/cui-events/backend
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  14:00:01
+   Duration  1.07s (import 50%, tests 38%, transform 11%, setup 1%)
+

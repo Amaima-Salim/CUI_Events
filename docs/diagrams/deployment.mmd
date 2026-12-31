@@ -1,0 +1,13 @@
+flowchart TD
+  B[Browser] -->|localhost port 8080| N[nginx]
+  N -->|Pages and Next APIs| W[Next standalone]
+  N -->|REST and sockets| A[API replica 1]
+  N -->|REST and sockets| C[API replica 2]
+  W -->|Service DNS| A
+  W -->|Service DNS| C
+  A --> M[(Mongo rs0)]
+  C --> M
+  A <--> R[(Redis)]
+  C <--> R
+  S[One-time seed] --> M
+  M --> D[Data volume]

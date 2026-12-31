@@ -1,0 +1,6 @@
+Cross-instance seats:changed received {
+  eventId: '6b361812b01ae0c28ed04e88',
+  seatsLeft: 498,
+  capacity: 500,
+  at: '2026-12-31T08:56:55.388Z'
+}

@@ -1,0 +1,11 @@
+HTTP/1.1 503 Service Unavailable
+x-correlation-id: e5c60b25-a984-485e-b089-e26a4cdf86e9
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+cache-control: no-store
+content-type: application/json
+Date: Thu, 31 Dec 2026 08:57:27 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"status":"unhealthy","uptime":28.745198156,"timestamp":"2026-12-31T08:57:27.994Z","dependencies":{"api":"down"}}
